@@ -1,0 +1,64 @@
+{
+  "redirects": [
+    {
+      "source": "/",
+      "destination": "https://www.srisriradhakrishnachandra.online/seva/dono/",
+      "permanent": false
+    },
+    {
+      "source": "/index.html",
+      "destination": "https://www.srisriradhakrishnachandra.online/seva/dono/",
+      "permanent": false
+    },
+    {
+      "source": "/pay",
+      "destination": "https://www.srisriradhakrishnachandra.online/seva/dono/pay",
+      "permanent": false
+    },
+    {
+      "source": "/pay.html",
+      "destination": "https://www.srisriradhakrishnachandra.online/seva/dono/pay",
+      "permanent": false
+    },
+    {
+      "source": "/granth-daan",
+      "destination": "https://www.srisriradhakrishnachandra.online/seva/dono/granth-daan",
+      "permanent": false
+    },
+    {
+      "source": "/granth-daan.html",
+      "destination": "https://www.srisriradhakrishnachandra.online/seva/dono/granth-daan",
+      "permanent": false
+    },
+    {
+      "source": "/seva-gau",
+      "destination": "https://www.srisriradhakrishnachandra.online/seva/dono/seva-gau",
+      "permanent": false
+    },
+    {
+      "source": "/seva-gau.html",
+      "destination": "https://www.srisriradhakrishnachandra.online/seva/dono/seva-gau",
+      "permanent": false
+    },
+    {
+      "source": "/seva-mandir",
+      "destination": "https://www.srisriradhakrishnachandra.online/seva/dono/seva-mandir",
+      "permanent": false
+    },
+    {
+      "source": "/seva-mandir.html",
+      "destination": "https://www.srisriradhakrishnachandra.online/seva/dono/seva-mandir",
+      "permanent": false
+    },
+    {
+      "source": "/temple-development",
+      "destination": "https://www.srisriradhakrishnachandra.online/seva/dono/temple-development",
+      "permanent": false
+    },
+    {
+      "source": "/temple-development.html",
+      "destination": "https://www.srisriradhakrishnachandra.online/seva/dono/temple-development",
+      "permanent": false
+    }
+  ]
+}
